@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cuenta Regresiva</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <!-- Header -->
+  <header class="header">
+    <h1 class="header-title" data-i18n="myEvents">Mis Eventos</h1>
+  </header>
+
+  <!-- Main Container - View Mode -->
+  <main id="viewContainer" class="container">
+    <div id="eventsList" class="events-list">
+      <!-- Events will be rendered here -->
+    </div>
+    <div id="emptyState" class="empty-state hidden">
+      <svg width="64" height="64" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+        <circle cx="12" cy="12" r="10"></circle>
+        <polyline points="12 6 12 12 16 14"></polyline>
+      </svg>
+      <p data-i18n="noEvents">No hay eventos</p>
+      <p class="empty-state-hint" data-i18n="createFirstEvent">¡Crea tu primer evento!</p>
+    </div>
+    <button type="button" id="addEventBtn" class="add-btn">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+        <line x1="12" y1="5" x2="12" y2="19"></line>
+        <line x1="5" y1="12" x2="19" y2="12"></line>
+      </svg>
+      <span data-i18n="newEvent">Nuevo Evento</span>
+    </button>
+  </main>
+
+  <!-- Edit Container - Edit Mode -->
+  <aside id="editContainer" class="container hidden">
+    <form id="eventForm" class="event-form">
+      <div class="form-group">
+        <label for="eventTitle" data-i18n="eventName">Nombre del evento</label>
+        <input
+          type="text"
+          id="eventTitle"
+          name="title"
+          data-i18n-placeholder="eventNamePlaceholder"
+          placeholder="Ej: Cumpleaños, Vacaciones..."
+          required
+          maxlength="50"
+        >
+      </div>
+
+      <div class="form-group">
+        <label for="eventDate" data-i18n="eventDate">Fecha y hora</label>
+        <input
+          type="datetime-local"
+          id="eventDate"
+          name="targetDate"
+          required
+        >
+      </div>
+
+      <div class="form-group">
+        <label data-i18n="displayUntil">Mostrar hasta</label>
+        <input type="range" id="displayLevel" name="displayLevel" min="1" max="4" value="4" step="1">
+        <div class="progress-bar-labels">
+          <span data-i18n="unitDays">Días</span>
+          <span data-i18n="unitHours">Horas</span>
+          <span data-i18n="unitMinutes">Minutos</span>
+          <span data-i18n="unitSeconds">Segundos</span>
+        </div>
+      </div>
+
+      <div class="form-group">
+        <label data-i18n="preview">Previsualización</label>
+        <div id="previewCountdown" class="preview-countdown">
+          <div class="preview-unit">
+            <div class="preview-digit">15</div>
+            <span class="preview-label" data-i18n="unitDaysPlural">días</span>
+          </div>
+          <div class="preview-separator">:</div>
+          <div class="preview-unit">
+            <div class="preview-digit">08</div>
+            <span class="preview-label" data-i18n="unitHoursPlural">horas</span>
+          </div>
+          <div class="preview-separator">:</div>
+          <div class="preview-unit">
+            <div class="preview-digit">30</div>
+            <span class="preview-label" data-i18n="unitMinutesPlural">minutos</span>
+          </div>
+          <div class="preview-separator">:</div>
+          <div class="preview-unit">
+            <div class="preview-digit">45</div>
+            <span class="preview-label" data-i18n="unitSecondsPlural">segundos</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="form-actions">
+        <button type="submit" class="btn btn-primary" data-i18n="save">Guardar</button>
+        <button type="button" id="cancelBtn" class="btn btn-secondary" data-i18n="cancel">Cancelar</button>
+      </div>
+    </form>
+  </aside>
+
+  <!-- Scripts -->
+  <script src="../lib/i18n.js"></script>
+  <script src="../lib/storage.js"></script>
+  <script src="../lib/time-utils.js"></script>
+  <script src="../lib/event-manager.js"></script>
+  <script src="popup.js"></script>
+  <script>
+    // Initialize i18n on page load
+    document.addEventListener('DOMContentLoaded', () => {
+      I18n.init();
+    });
+  </script>
+</body>
+</html>

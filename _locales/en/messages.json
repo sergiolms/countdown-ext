@@ -1,0 +1,126 @@
+{
+  "appName": {
+    "message": "Countdown Timer",
+    "description": "Extension name"
+  },
+  "appDescription": {
+    "message": "Manage multiple countdowns with elegant animations",
+    "description": "Extension description"
+  },
+  "myEvents": {
+    "message": "My Events",
+    "description": "Header title"
+  },
+  "noEvents": {
+    "message": "No events",
+    "description": "Message when there are no events"
+  },
+  "createFirstEvent": {
+    "message": "Create your first event!",
+    "description": "Hint to create first event"
+  },
+  "newEvent": {
+    "message": "New Event",
+    "description": "Button to create new event"
+  },
+  "eventName": {
+    "message": "Event name",
+    "description": "Label for name field"
+  },
+  "eventNamePlaceholder": {
+    "message": "Ex: Birthday, Vacation...",
+    "description": "Placeholder for event name"
+  },
+  "eventDate": {
+    "message": "Date and time",
+    "description": "Label for date field"
+  },
+  "displayUntil": {
+    "message": "Display until",
+    "description": "Label for units selector"
+  },
+  "preview": {
+    "message": "Preview",
+    "description": "Label for countdown preview"
+  },
+  "save": {
+    "message": "Save",
+    "description": "Save button"
+  },
+  "cancel": {
+    "message": "Cancel",
+    "description": "Cancel button"
+  },
+  "edit": {
+    "message": "Edit event",
+    "description": "Edit button tooltip"
+  },
+  "delete": {
+    "message": "Delete event",
+    "description": "Delete button tooltip"
+  },
+  "confirmDelete": {
+    "message": "Delete this event?",
+    "description": "Confirmation message on delete"
+  },
+  "errorSaving": {
+    "message": "Error saving event. Please try again.",
+    "description": "Error message when saving"
+  },
+  "errorDeleting": {
+    "message": "Error deleting event.",
+    "description": "Error message when deleting"
+  },
+  "selectFutureDate": {
+    "message": "Please select a future date.",
+    "description": "Date validation error"
+  },
+  "unitDays": {
+    "message": "Days",
+    "description": "Days unit (label)"
+  },
+  "unitHours": {
+    "message": "Hours",
+    "description": "Hours unit (label)"
+  },
+  "unitMinutes": {
+    "message": "Minutes",
+    "description": "Minutes unit (label)"
+  },
+  "unitSeconds": {
+    "message": "Seconds",
+    "description": "Seconds unit (label)"
+  },
+  "unitDay": {
+    "message": "day",
+    "description": "Day unit singular"
+  },
+  "unitDaysPlural": {
+    "message": "days",
+    "description": "Days unit plural"
+  },
+  "unitHour": {
+    "message": "hour",
+    "description": "Hour unit singular"
+  },
+  "unitHoursPlural": {
+    "message": "hours",
+    "description": "Hours unit plural"
+  },
+  "unitMinute": {
+    "message": "minute",
+    "description": "Minute unit singular"
+  },
+  "unitMinutesPlural": {
+    "message": "minutes",
+    "description": "Minutes unit plural"
+  },
+  "unitSecond": {
+    "message": "second",
+    "description": "Second unit singular"
+  },
+  "unitSecondsPlural": {
+    "message": "seconds",
+    "description": "Seconds unit plural"
+  }
+}

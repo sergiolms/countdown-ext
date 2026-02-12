@@ -1,0 +1,126 @@
+{
+  "appName": {
+    "message": "Cuenta Regresiva",
+    "description": "Nombre de la extensión"
+  },
+  "appDescription": {
+    "message": "Gestiona múltiples cuentas regresivas con animaciones elegantes",
+    "description": "Descripción de la extensión"
+  },
+  "myEvents": {
+    "message": "Mis Eventos",
+    "description": "Título del header"
+  },
+  "noEvents": {
+    "message": "No hay eventos",
+    "description": "Mensaje cuando no hay eventos"
+  },
+  "createFirstEvent": {
+    "message": "¡Crea tu primer evento!",
+    "description": "Sugerencia para crear primer evento"
+  },
+  "newEvent": {
+    "message": "Nuevo Evento",
+    "description": "Botón para crear nuevo evento"
+  },
+  "eventName": {
+    "message": "Nombre del evento",
+    "description": "Label para campo de nombre"
+  },
+  "eventNamePlaceholder": {
+    "message": "Ej: Cumpleaños, Vacaciones...",
+    "description": "Placeholder para nombre del evento"
+  },
+  "eventDate": {
+    "message": "Fecha y hora",
+    "description": "Label para campo de fecha"
+  },
+  "displayUntil": {
+    "message": "Mostrar hasta",
+    "description": "Label para selector de unidades"
+  },
+  "preview": {
+    "message": "Previsualización",
+    "description": "Label para preview del countdown"
+  },
+  "save": {
+    "message": "Guardar",
+    "description": "Botón guardar"
+  },
+  "cancel": {
+    "message": "Cancelar",
+    "description": "Botón cancelar"
+  },
+  "edit": {
+    "message": "Editar evento",
+    "description": "Tooltip botón editar"
+  },
+  "delete": {
+    "message": "Eliminar evento",
+    "description": "Tooltip botón eliminar"
+  },
+  "confirmDelete": {
+    "message": "¿Eliminar este evento?",
+    "description": "Mensaje de confirmación al eliminar"
+  },
+  "errorSaving": {
+    "message": "Error al guardar el evento. Por favor, intenta de nuevo.",
+    "description": "Mensaje de error al guardar"
+  },
+  "errorDeleting": {
+    "message": "Error al eliminar el evento.",
+    "description": "Mensaje de error al eliminar"
+  },
+  "selectFutureDate": {
+    "message": "Por favor, selecciona una fecha futura.",
+    "description": "Error de validación de fecha"
+  },
+  "unitDays": {
+    "message": "Días",
+    "description": "Unidad días (label)"
+  },
+  "unitHours": {
+    "message": "Horas",
+    "description": "Unidad horas (label)"
+  },
+  "unitMinutes": {
+    "message": "Minutos",
+    "description": "Unidad minutos (label)"
+  },
+  "unitSeconds": {
+    "message": "Segundos",
+    "description": "Unidad segundos (label)"
+  },
+  "unitDay": {
+    "message": "día",
+    "description": "Unidad día singular"
+  },
+  "unitDaysPlural": {
+    "message": "días",
+    "description": "Unidad días plural"
+  },
+  "unitHour": {
+    "message": "hora",
+    "description": "Unidad hora singular"
+  },
+  "unitHoursPlural": {
+    "message": "horas",
+    "description": "Unidad horas plural"
+  },
+  "unitMinute": {
+    "message": "minuto",
+    "description": "Unidad minuto singular"
+  },
+  "unitMinutesPlural": {
+    "message": "minutos",
+    "description": "Unidad minutos plural"
+  },
+  "unitSecond": {
+    "message": "segundo",
+    "description": "Unidad segundo singular"
+  },
+  "unitSecondsPlural": {
+    "message": "segundos",
+    "description": "Unidad segundos plural"
+  }
+}

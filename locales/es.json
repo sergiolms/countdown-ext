@@ -1,0 +1,48 @@
+{
+  "extension": {
+    "name": "Cuenta Regresiva",
+    "description": "Gestiona múltiples cuentas regresivas con animaciones atractivas"
+  },
+  "header": {
+    "title": "Mis Eventos",
+    "viewMode": "Modo Vista",
+    "editMode": "Modo Edición"
+  },
+  "buttons": {
+    "newEvent": "Nuevo Evento",
+    "save": "Guardar",
+    "cancel": "Cancelar",
+    "delete": "Eliminar"
+  },
+  "form": {
+    "eventName": "Nombre del evento",
+    "eventNamePlaceholder": "Ej: Cumpleaños, Vacaciones...",
+    "dateTime": "Fecha y hora",
+    "timeUnit": "Unidad de tiempo",
+    "autoSwitch": "Cambio automático de unidades"
+  },
+  "units": {
+    "days": "Días",
+    "hours": "Horas",
+    "minutes": "Minutos",
+    "seconds": "Segundos",
+    "day": "día",
+    "days_plural": "días",
+    "hour": "hora",
+    "hours_plural": "horas",
+    "minute": "minuto",
+    "minutes_plural": "minutos",
+    "second": "segundo",
+    "seconds_plural": "segundos"
+  },
+  "empty": {
+    "title": "No hay eventos",
+    "hint": "¡Crea tu primer evento!"
+  },
+  "messages": {
+    "confirmDelete": "¿Eliminar este evento?",
+    "errorCreate": "Error al crear el evento. Por favor, intenta de nuevo.",
+    "errorDelete": "Error al eliminar el evento.",
+    "invalidDate": "Por favor, selecciona una fecha futura."
+  }
+}

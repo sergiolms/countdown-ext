@@ -1,0 +1,48 @@
+{
+  "extension": {
+    "name": "Countdown Timer",
+    "description": "Manage multiple countdowns with beautiful animations"
+  },
+  "header": {
+    "title": "My Events",
+    "viewMode": "View Mode",
+    "editMode": "Edit Mode"
+  },
+  "buttons": {
+    "newEvent": "New Event",
+    "save": "Save",
+    "cancel": "Cancel",
+    "delete": "Delete"
+  },
+  "form": {
+    "eventName": "Event name",
+    "eventNamePlaceholder": "E.g: Birthday, Vacation...",
+    "dateTime": "Date and time",
+    "timeUnit": "Time unit",
+    "autoSwitch": "Auto-switch units"
+  },
+  "units": {
+    "days": "Days",
+    "hours": "Hours",
+    "minutes": "Minutes",
+    "seconds": "Seconds",
+    "day": "day",
+    "days_plural": "days",
+    "hour": "hour",
+    "hours_plural": "hours",
+    "minute": "minute",
+    "minutes_plural": "minutes",
+    "second": "second",
+    "seconds_plural": "seconds"
+  },
+  "empty": {
+    "title": "No events",
+    "hint": "Create your first event!"
+  },
+  "messages": {
+    "confirmDelete": "Delete this event?",
+    "errorCreate": "Error creating event. Please try again.",
+    "errorDelete": "Error deleting event.",
+    "invalidDate": "Please select a future date."
+  }
+}
